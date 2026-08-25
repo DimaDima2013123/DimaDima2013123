@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Dima and i create blogs/image-classifiers/2D-Games and much more using # Python
+I'm Dima and i create blogs/image-classifiers/2D-Games and much more using Python and its Libraries
 
 <!--
 **DimaDima2013123/DimaDima2013123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
