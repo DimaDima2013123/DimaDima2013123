@@ -1,18 +1,24 @@
-## Hi there 👋
+# Hi there 👋
 
-I'm Dima and i create blogs/image-classifiers/2D-Games and much more using Python and its Libraries
+I'm **Dima**, a developer passionate about building projects with **Python** and its surrounding ecosystem.
 
-<!--
-**DimaDima2013123/DimaDima2013123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠️ What I Build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🤖 **Image Classification Models**
+  Machine learning scripts utilizing libraries like **TensorFlow**, **Keras**, and **OpenCV**.
+
+* 🎮 **2D Games & Interactive Applications**
+  Custom game mechanics, logic controllers, and 2D project development.
+
+* ⚡ **Automation & Utilities**
+  Custom Python tools, data processing scripts, and automation workflows.
+
+---
+
+### 💻 Tech & Tools
+
+* **Language:** `Python`
+* **ML & Vision:** `TensorFlow` | `Keras` | `OpenCV`
+* **Development:** Scripting, Data Scraping, UI/UX Integrations
